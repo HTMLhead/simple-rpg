@@ -1,8 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { getCourseById, getCourseContent } from "@/lib/courses";
-import { Link } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+
+import { getCourseById, getCourseContent } from "@/lib/courses";
 
 export const Route = createFileRoute("/courses/$courseId")({
   component: CoursePage,
