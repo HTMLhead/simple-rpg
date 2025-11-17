@@ -10,7 +10,6 @@ export type Course = {
 export async function getCourses(): Promise<Course[]> {
   try {
     const response = await fetch("/data/courses.json");
-    console.log(response);
     if (!response.ok) {
       throw new Error("Failed to fetch courses");
     }
