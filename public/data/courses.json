@@ -1,0 +1,23 @@
+[
+  {
+    "id": "react-basics",
+    "title": "React 기초",
+    "description": "React의 기본 개념과 사용법을 학습합니다.",
+    "duration": "2주",
+    "level": "초급"
+  },
+  {
+    "id": "typescript-advanced",
+    "title": "TypeScript 고급",
+    "description": "TypeScript의 고급 기능과 패턴을 다룹니다.",
+    "duration": "3주",
+    "level": "중급"
+  },
+  {
+    "id": "tanstack-router",
+    "title": "TanStack Router",
+    "description": "TanStack Router를 사용한 라우팅 구현 방법을 학습합니다.",
+    "duration": "1주",
+    "level": "중급"
+  }
+]
